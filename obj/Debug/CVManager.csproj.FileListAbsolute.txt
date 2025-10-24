@@ -1,0 +1,977 @@
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CVManager\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Downloads\CVManager\bin\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager\bin\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.commons.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.forms.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.io.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.layout.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.sign.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.svg.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.commons.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.forms.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.io.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.layout.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.sign.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itext.svg.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Downloads\CVManager\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itextsharp.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\itextsharp.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.commons.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.forms.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.io.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.layout.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.sign.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.svg.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itextsharp.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.commons.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.forms.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.io.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.layout.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.sign.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itext.svg.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\itextsharp.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Downloads\CVManager -Test\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.Form1.resources
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager -Test\obj\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.commons.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.forms.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.io.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.layout.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.sign.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.svg.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itextsharp.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.commons.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.forms.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.io.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.layout.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.sign.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itext.svg.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\itextsharp.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.Form1.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - DB2 - Test\obj\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.commons.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.forms.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.io.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.layout.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.sign.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.svg.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itextsharp.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.commons.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.forms.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.io.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.layout.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.sign.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itext.svg.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\itextsharp.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Downloads\CVManager - DB2\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.Form1.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - DB2\obj\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.commons.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.forms.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.io.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.layout.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.sign.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.svg.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itextsharp.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.commons.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.forms.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.io.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.layout.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.sign.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itext.svg.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\itextsharp.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Downloads\CVManager - DB1\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.Form1.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - DB1\obj\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Data.Desktop.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Data.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Utils.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.XtraBars.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.XtraEditors.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.commons.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.forms.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.io.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.layout.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.sign.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.svg.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itextsharp.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Printing.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Sparkline.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Pdf.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Pdf.v21.2.Drawing.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\stdole.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Data.Desktop.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Data.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Utils.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.XtraBars.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.XtraEditors.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.commons.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.forms.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.io.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.layout.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.sign.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itext.svg.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\itextsharp.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Printing.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Sparkline.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Pdf.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\DevExpress.Pdf.v21.2.Drawing.xml
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\de\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\es\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ja\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ru\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\de\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\es\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ja\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ru\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\de\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\es\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ja\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ru\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\de\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\es\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ja\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ru\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\de\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\es\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ja\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ru\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\de\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\es\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ja\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ru\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\de\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\es\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ja\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\bin\Debug\ru\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.StatisticsForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.exe.licenses
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - Test\obj\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Data.Desktop.v21.2.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Data.v21.2.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Utils.v21.2.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.XtraBars.v21.2.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.XtraEditors.v21.2.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Printing.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Sparkline.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Drawing.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\stdole.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Data.Desktop.v21.2.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Data.v21.2.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Utils.v21.2.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.XtraBars.v21.2.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.XtraEditors.v21.2.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Printing.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Sparkline.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Drawing.xml
+C:\Users\Admin\Downloads\CVManager\bin\Debug\de\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\es\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ja\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ru\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\de\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\es\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ja\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ru\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\de\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\es\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ja\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ru\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\de\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\es\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ja\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ru\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\de\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\es\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ja\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ru\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\de\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\es\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ja\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ru\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\de\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\es\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ja\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\bin\Debug\ru\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.StatisticsForm.resources
+C:\Users\Admin\Downloads\CVManager\obj\Debug\CVManager.exe.licenses
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\CVManager.exe
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\CVManager.pdb
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Data.Desktop.v21.2.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Data.v21.2.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Utils.v21.2.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.XtraBars.v21.2.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.XtraEditors.v21.2.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.commons.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.forms.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.io.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.layout.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.sign.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.svg.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itextsharp.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Memory.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Printing.v21.2.Core.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Sparkline.v21.2.Core.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Core.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Drawing.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\stdole.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Data.Desktop.v21.2.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Data.v21.2.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Utils.v21.2.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.XtraBars.v21.2.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.XtraEditors.v21.2.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.commons.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.forms.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.io.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.layout.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.sign.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itext.svg.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\itextsharp.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Memory.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Printing.v21.2.Core.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Sparkline.v21.2.Core.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Core.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Drawing.xml
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\de\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\es\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ja\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ru\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\de\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\es\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ja\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ru\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\de\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\es\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ja\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ru\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\de\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\es\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ja\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ru\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\de\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\es\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ja\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ru\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\de\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\es\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ja\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ru\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\de\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\es\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ja\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\bin\Debug\ru\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.StatisticsForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.exe.licenses
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.exe
+C:\Users\Admin\Documents\HK8\Lập trình ứng dụng\CVManager\obj\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\CVManager.pdb
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Data.Desktop.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Data.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Utils.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.XtraBars.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.XtraEditors.v21.2.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.commons.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.forms.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.io.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.layout.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.sign.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.svg.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itextsharp.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Printing.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Sparkline.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Pdf.v21.2.Core.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Pdf.v21.2.Drawing.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\stdole.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Data.Desktop.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Data.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Utils.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.XtraBars.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.XtraEditors.v21.2.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.commons.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.forms.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.io.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.layout.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.sign.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itext.svg.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\itextsharp.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Printing.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Sparkline.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Pdf.v21.2.Core.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\DevExpress.Pdf.v21.2.Drawing.xml
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\de\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\es\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ja\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ru\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\de\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\es\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ja\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ru\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\de\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\es\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ja\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ru\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\de\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\es\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ja\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ru\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\de\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\es\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ja\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ru\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\de\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\es\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ja\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ru\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\de\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\es\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ja\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\bin\Debug\ru\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.ChamDiemCVForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.StatisticsForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.exe.licenses
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.exe
+C:\Users\Admin\Downloads\CVManager - Copy\obj\Debug\CVManager.pdb
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\CVManager.exe.config
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\CVManager.exe
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\CVManager.pdb
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Data.Desktop.v21.2.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Data.v21.2.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Utils.v21.2.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.XtraBars.v21.2.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.XtraEditors.v21.2.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.commons.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.forms.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.io.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.layout.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.sign.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.svg.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itextsharp.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Memory.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Printing.v21.2.Core.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Sparkline.v21.2.Core.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Core.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Drawing.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\stdole.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Data.Desktop.v21.2.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Data.v21.2.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Utils.v21.2.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.XtraBars.v21.2.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.XtraEditors.v21.2.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.commons.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.forms.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.io.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.layout.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.sign.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itext.svg.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\itextsharp.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Memory.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Printing.v21.2.Core.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Sparkline.v21.2.Core.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Core.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\DevExpress.Pdf.v21.2.Drawing.xml
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\de\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\es\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ja\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ru\DevExpress.Data.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\de\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\es\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ja\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ru\DevExpress.Utils.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\de\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\es\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ja\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ru\DevExpress.XtraBars.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\de\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\es\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ja\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ru\DevExpress.XtraEditors.v21.2.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\de\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\es\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ja\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ru\DevExpress.Printing.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\de\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\es\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ja\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ru\DevExpress.Sparkline.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\de\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\es\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ja\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\bin\Debug\ru\DevExpress.Pdf.v21.2.Core.resources.dll
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.exe.config
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.csproj.ResolveComReference.cache
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.ChamDiemCVForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.CreateAdminForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.CVForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.LoginForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.MainForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.MainForm2.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.PreviewForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.Properties.Resources.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.RegisterForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.StatisticsForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.UserForm.resources
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.exe.licenses
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.csproj.Up2Date
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.exe
+C:\Users\Admin\Documents\Tất cả đồ án\CVManager\obj\Debug\CVManager.pdb

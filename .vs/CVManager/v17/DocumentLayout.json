@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|c:\\users\\admin\\documents\\t\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\cvmanager\\mainform2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|solutionrelative:mainform2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\mainform2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|solutionrelative:mainform2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|solutionrelative:userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC42991A-8B0A-406C-91A7-9B277DE238FA}|CVManager.csproj|solutionrelative:userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm2.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\MainForm2.cs",
+              "RelativeDocumentMoniker": "MainForm2.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\MainForm2.cs",
+              "RelativeToolTip": "MainForm2.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAwL8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T14:29:11.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\MainForm2.cs",
+              "RelativeDocumentMoniker": "MainForm2.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\CVManager - Copy\\MainForm2.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\CVManager - Copy\\MainForm2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T14:28:54.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\UserForm.cs",
+              "RelativeDocumentMoniker": "UserForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\UserForm.cs",
+              "RelativeToolTip": "UserForm.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAuwM8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T03:09:25.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\UserForm.cs",
+              "RelativeDocumentMoniker": "UserForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\CVManager - Copy\\UserForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\CVManager - Copy\\UserForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T03:09:22.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwFQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T05:52:12.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\T\u1EA5t c\u1EA3 \u0111\u1ED3 \u00E1n\\CVManager\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\CVManager - Copy\\MainForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\CVManager - Copy\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T05:52:08.771Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
